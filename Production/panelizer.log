@@ -1,0 +1,10 @@
+2026-05-04 19:44:09,953 - panelizer_logger - WARNING - Version check failed. "10.0.1" may not be supported. Panelizing may fail
+2026-05-04 19:44:11,996 - panelizer_logger - ERROR - 
+START: 2026-05-04T19:44:09.957328
+Board saved by user.
+Zones filled by Panelizer.
+
+Board: C:\git\zdenduino\Production\zdenduino_panelized.kicad_pcb
+Board dimensions: 30.30 x 40.90 mm.
+Panel size is too small for board. Quitting.
+
